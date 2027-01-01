@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رطبًا — الدعم والخصوصية</title>
+<title>رطبًا: التنزيل والدعم والخصوصية</title>
 <style>
   :root{color-scheme:light dark}
   body{font-family:system-ui,sans-serif;line-height:1.8;max-width:680px;margin:0 auto;padding:32px 24px}
   h1{margin:0 0 8px}
   h2{margin:40px 0 8px;font-size:1.25rem}
   p,ul{margin:8px 0}
+  .get{display:inline-block;margin:16px 0 8px;padding:14px 32px;border-radius:14px;background:#14463A;color:#fff;font-weight:700;text-decoration:none}
+  .get:focus-visible{outline:3px solid #C9A24A;outline-offset:3px}
+  small{opacity:.8}
   [lang=en]{border-top:1px solid #8884;margin-top:48px;padding-top:16px}
 </style>
 </head>
 <body>
 <h1>رطبًا</h1>
 <p>تطبيق للأذكار والمصحف ومواقيت الصلاة، من تطوير Azzeddine El Khaldi.</p>
+
+<h2>التنزيل</h2>
+<p><a class="get" id="get" href="https://abcdecoart.com/wp-content/uploads/2026/12/ratban-0.9.47.apk">تنزيل «رطبًا» لأندرويد</a><br>
+<small><span id="ver"></span>مجاني وبلا إعلانات، لأندرويد 8 وما بعده. بعد التنزيل افتح الملف، واسمح لمتصفحك بتثبيت التطبيقات إذا سألك الهاتف.</small></p>
+<p>على iPhone: التطبيق في مرحلة التجربة، ولم يصل بعد إلى App Store.</p>
 
 <h2>الدعم</h2>
 <p>للسؤال أو الإبلاغ عن خطأ: <a href="mailto:dzizozilab@gmail.com">dzizozilab@gmail.com</a></p>
@@ -25,19 +33,29 @@
 
 <h2>الموقع</h2>
 <p>يُستعمل موقعك لحساب مواقيت الصلاة واتجاه القبلة، وللتذكير بالأذكار حسب المكان والتنقل، ويبقى في هاتفك.</p>
-<p>استثناء واحد: إذا مكثتَ في مكان لا يعرفه التطبيق وكان خيار «اسألني في الأماكن الجديدة» مفعّلًا، يرسل iPhone إحداثيات المكان إلى خرائط Apple لمعرفة ما حوله، دون اسمك أو حسابك. يمكنك إيقاف الخيار، أو سحب إذن الموقع من إعدادات iPhone.</p>
+<p>على أندرويد يُرسَل موقع تقريبي (نحو كيلومتر) إلى open-meteo.com لمعرفة الطقس، وإلى overpass-api.de وabcdecoart.com لمعرفة المساجد القريبة، دون اسمك أو حسابك. وإذا اخترت رفع مسح مسجد، تُرسَل نقاط زواياه التي سجّلتها ومعرّف عشوائي إلى abcdecoart.com؛ لطلب حذفها راسل بريد الدعم.</p>
+<p>على iPhone: إذا مكثتَ في مكان لا يعرفه التطبيق وكان خيار «اسألني في الأماكن الجديدة» مفعّلًا، يرسل iPhone إحداثيات المكان إلى خرائط Apple لمعرفة ما حوله، دون اسمك أو حسابك. يمكنك إيقاف الخيار، أو سحب إذن الموقع من إعدادات iPhone.</p>
 
 <h2>الاتصال بالإنترنت</h2>
 <p>يحمّل التطبيق صفحات المصحف والتلاوات ومعاني الكلمات وأسعار المعادن لحساب الزكاة وتواريخ الأشهر الهجرية من خوادم خارجية، منها mp3quran.net وeveryayah.com وway2quran.com وquran.ws وquranpedia.net وalquran.cloud وGitHub وjsDelivr وabcdecoart.com. تستقبل هذه الخوادم، كأي موقع، عنوان IP الخاص بك واسم الملف المطلوب.</p>
 
 <h2>بياناتك</h2>
-<p>إعداداتك وعدّاداتك محفوظة في هاتفك، وتُمحى بحذف التطبيق.</p>
-<p>آخر تحديث: 27 دجنبر 2026.</p>
+<p>إعداداتك وعدّاداتك محفوظة في هاتفك، ولا تصل إلينا.</p>
+<p>ابتداءً من النسخة 0.9.49 على أندرويد و0.7.20 على iPhone: إذا كان النسخ الاحتياطي (Google) أو iCloud مفعّلًا في هاتفك، تُحفظ نسخة من تقدّمك (نقاط «نور» والقراءة والملاحظات والإعدادات) في حسابك أنت، ليعود إليك بعد حذف التطبيق أو على هاتف جديد. أماكنك المحفوظة ليست فيها. لإيقافها أو حذفها استعمل إعدادات النسخ الاحتياطي في هاتفك.</p>
+<p>آخر تحديث: 1 يناير 2027.</p>
 
 <section lang="en" dir="ltr">
 <h2>Support and privacy (summary)</h2>
 <p>Support: <a href="mailto:dzizozilab@gmail.com">dzizozilab@gmail.com</a></p>
-<p>Ratban has no accounts, ads, analytics or tracking, and the developer collects no personal data. Location stays on the device, except when the optional “ask me in new places” setting is on: coordinates of an unknown place are then sent to Apple Maps. Content (Quran pages, recitations, word meanings, metal prices, Hijri month dates) is downloaded from third-party servers, which receive your IP address and the requested file.</p>
+<p>Ratban has no accounts, ads, analytics or tracking, and the developer collects no personal data. On Android an approximate location (about 1 km) is sent to open-meteo.com for the weather and to overpass-api.de and abcdecoart.com for nearby mosques; a mosque survey you choose to upload is sent to abcdecoart.com. From Android 0.9.49 and iPhone 0.7.20, if your phone's backup or iCloud is on, a copy of your progress (never your places) is kept in your own Google or iCloud account; it does not reach us. Otherwise location stays on the device, except on iPhone when the optional “ask me in new places” setting is on: coordinates of an unknown place are then sent to Apple Maps. Content (Quran pages, recitations, word meanings, metal prices, Hijri month dates) is downloaded from third-party servers, which receive your IP address and the requested file.</p>
 </section>
+<script>
+// the newest published version, so the button never gives an old one
+fetch("https://abcdecoart.com/wp-json/wp/v2/media?search=ratban-0&per_page=50&_fields=source_url").then(r=>r.json()).then(l=>{
+  const v=l.map(x=>({u:x.source_url,m:/ratban-(\d+)\.(\d+)\.(\d+)\.apk$/.exec(x.source_url)})).filter(x=>x.m&&x.u.startsWith("https://abcdecoart.com/"))
+    .sort((a,b)=>b.m[1]-a.m[1]||b.m[2]-a.m[2]||b.m[3]-a.m[3])[0];
+  if(v){document.getElementById("get").href=v.u;document.getElementById("ver").textContent="النسخة "+v.m.slice(1).join(".")+". "}
+}).catch(()=>{});
+</script>
 </body>
 </html>
